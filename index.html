@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GameUltimate Cheats - Мощные читы для популярных игр</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #0d1117 0%, #161b22 100%);
+            color: #c9d1d9;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding-bottom: 40px;
+        }
+        
+        header {
+            background: rgba(13, 17, 23, 0.8);
+            backdrop-filter: blur(10px);
+            padding: 20px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 2px solid #238636;
+        }
+        
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        
+        .logo-text {
+            font-size: 24px;
+            font-weight: bold;
+            color: #238636;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+        }
+        
+        .logo-icon {
+            font-size: 28px;
+            color: #3fb950;
+        }
+        
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 25px;
+        }
+        
+        nav a {
+            color: #c9d1d9;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 16px;
+        }
+        
+        nav a:hover {
+            color: #3fb950;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: linear-gradient(to bottom, rgba(22, 27, 34, 0.7), rgba(13, 17, 23, 0.7)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3') center/cover;
+            border-radius: 15px;
+            margin: 30px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+            color: #ffffff;
+            text-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #f0f0f0;
+        }
+        
+        .games-section {
+            margin: 50px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 32px;
+            margin-bottom: 40px;
+            color: #3fb950;
+            position: relative;
+            padding-bottom: 15px;
+        }
+        
+        .section-title:after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 100px;
+            height: 3px;
+            background: #238636;
+            border-radius: 3px;
+        }
+        
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+        }
+        
+        .game-card {
+            background: linear-gradient(145deg, #161b22, #1a2029);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s, box-shadow 0.3s;
+border: 1px solid #30363d;
+            text-align: center;
+            padding: 25px 20px;
+        }
+        
+        .game-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+            border-color: #3fb950;
+        }
+        
+        .game-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+            color: #3fb950;
+        }
+        
+        .game-title {
+            font-size: 22px;
+            margin-bottom: 10px;
+            color: #ffffff;
+        }
+        
+        .game-desc {
+            font-size: 15px;
+            color: #8b949e;
+            margin-bottom: 20px;
+        }
+        
+        .features {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        
+        .feature {
+            flex-basis: calc(33.333% - 20px);
+            background: linear-gradient(145deg, #161b22, #1a2029);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid #30363d;
+            transition: transform 0.3s;
+        }
+        
+        .feature:hover {
+            transform: translateY(-5px);
+            border-color: #3fb950;
+        }
+        
+        .feature-icon {
+            font-size: 40px;
+            color: #3fb950;
+            margin-bottom: 15px;
+        }
+        
+        .feature h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+        
+        .download-section {
+            text-align: center;
+            padding: 50px;
+            background: linear-gradient(to right, #161b22, #1c2129);
+            border-radius: 15px;
+            margin: 60px 0;
+            border: 1px solid #30363d;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .download-section:before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(63, 185, 80, 0.1) 0%, transparent 70%);
+            transform: rotate(30deg);
+        }
+        
+        .download-section h2 {
+            font-size: 32px;
+            margin-bottom: 20px;
+            color: #ffffff;
+            position: relative;
+        }
+        
+        .download-section p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 30px;
+            color: #f0f0f0;
+            position: relative;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background: linear-gradient(to right, #238636, #3fb950);
+            color: white;
+            padding: 18px 50px;
+            font-size: 22px;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 8px;
+            margin: 20px 0;
+            transition: all 0.3s;
+            cursor: pointer;
+            border: none;
+            position: relative;
+            box-shadow: 0 5px 15px rgba(35, 134, 54, 0.4);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(35, 134, 54, 0.6);
+        }
+        
+        .download-btn:active {
+            transform: translateY(1px);
+        }
+        
+        .counter {
+            margin-top: 15px;
+            font-size: 16px;
+            color: #8b949e;
+            position: relative;
+        }
+        
+        .warning {
+            color: #ff7b72;
+            font-size: 14px;
+            margin-top: 20px;
+            position: relative;
+        }
+        
+        .testimonials {
+            background: linear-gradient(to right, #161b22, #1c2129);
+padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 40px;
+            border: 1px solid #30363d;
+        }
+        
+        .testimonial {
+            margin-bottom: 25px;
+            padding: 20px;
+            background: rgba(13, 17, 23, 0.5);
+            border-radius: 10px;
+            border-left: 4px solid #238636;
+        }
+        
+        .testimonial p {
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        .testimonial strong {
+            color: #3fb950;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: rgba(13, 17, 23, 0.8);
+            border-radius: 10px;
+            margin-top: 40px;
+            border: 1px solid #30363d;
+        }
+        
+        footer p {
+            font-size: 14px;
+            color: #8b949e;
+            margin: 5px 0;
+        }
+        
+        /* Анимации */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        
+        .float {
+            animation: float 5s infinite ease-in-out;
+        }
+        
+        /* Адаптивность */
+        @media (max-width: 768px) {
+            .features {
+                flex-direction: column;
+            }
+            
+            .feature {
+                flex-basis: 100%;
+            }
+            
+            .games-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            nav ul {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .hero h1 {
+                font-size: 32px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <div class="logo-icon"><i class="fas fa-gamepad"></i></div>
+            <div class="logo-text">GameUltimate Cheats</div>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#"><i class="fas fa-home"></i> Главная</a></li>
+                <li><a href="#"><i class="fas fa-download"></i> Скачать</a></li>
+                <li><a href="#"><i class="fas fa-question-circle"></i> Поддержка</a></li>
+                <li><a href="#"><i class="fas fa-user"></i> Войти</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="container">
+        <div class="hero">
+            <h1>Мощные читы для ваших любимых игр</h1>
+            <p>Получите преимущество с нашими премиум-читами для самых популярных игр. Никаких банов, максимальная скрытность!</p>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                <h3>Полная необнаруживаемость</h3>
+                <p>Наши читы используют передовые технологии для обхода античитов</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+                <h3>Лёгкость использования</h3>
+                <p>Интуитивный интерфейс, с которым справится даже новичок</p>
+            </div>
+            <div class="feature">
+                <div class="feature-icon"><i class="fas fa-sync-alt"></i></div>
+                <h3>Регулярные обновления</h3>
+                <p>Мы постоянно обновляем наш софт для поддержки новых версий игр</p>
+</div>
+        </div>
+        
+        <div class="games-section">
+            <h2 class="section-title">Поддерживаемые игры</h2>
+            
+            <div class="games-grid">
+                <div class="game-card">
+                    <div class="game-icon"><i class="fab fa-steam"></i></div>
+                    <h3 class="game-title">Counter-Strike 2</h3>
+                    <p class="game-desc">AIM, Wallhack, Radar Hack и многое другое</p>
+                    <button class="download-btn" onclick="downloadFile()">Скачать для CS2</button>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-icon"><i class="fas fa-cube"></i></div>
+                    <h3 class="game-title">Minecraft</h3>
+                    <p class="game-desc">X-Ray, Fly, SpeedHack и другие моды</p>
+                    <button class="download-btn" onclick="downloadFile()">Скачать для MC</button>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-icon"><i class="fas fa-ghost"></i></div>
+                    <h3 class="game-title">Dead by Daylight</h3>
+                    <p class="game-desc">ESP, SpeedHack, Vision и другие возможности</p>
+                    <button class="download-btn" onclick="downloadFile()">Скачать для DBD</button>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-icon"><i class="fas fa-crosshairs"></i></div>
+                    <h3 class="game-title">Apex Legends</h3>
+                    <p class="game-desc">AIMbot, ESP, NoRecoil и другие функции</p>
+                    <button class="download-btn" onclick="downloadFile()">Скачать для Apex</button>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-icon"><i class="fas fa-battle-net"></i></div>
+                    <h3 class="game-title">Call of Duty: Warzone</h3>
+                    <p class="game-desc">Wallhack, AIM, Radar и многое другое</p>
+                    <button class="download-btn" onclick="downloadFile()">Скачать для Warzone</button>
+                </div>
+                
+                <div class="game-card">
+                    <div class="game-icon"><i class="fab fa-windows"></i></div>
+                    <h3 class="game-title">Fortnite</h3>
+                    <p class="game-desc">AIM, ESP, LootHack и другие возможности</p>
+                    <button class="download-btn" onclick="downloadFile()">Скачать для Fortnite</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="download-section">
+            <h2>Скачайте наш универсальный чит прямо сейчас!</h2>
+            <p>Получите доступ ко всем функциям для всех игр с одной лицензией</p>
+            
+            <button class="download-btn pulse" onclick="downloadFile()"><i class="fas fa-download"></i> УСТАНОВИТЬ</button>
+            
+            <div class="counter">Скачано сегодня: <span id="downloadCount">2843</span> раз</div>
+            <div class="warning">Внимание: Использование читов может нарушать правила игры. Используйте на свой риск.</div>
+        </div>
+        
+        <div class="testimonials">
+            <h2 class="section-title">Отзывы пользователей</h2>
+            
+            <div class="testimonial">
+                <p>"Использую уже 3 месяца, ни одного бана! Лучший чит на рынке. AIM для CS2 просто невероятный."</p>
+                <strong>- Алексей, CS:GO</strong>
+            </div>
+            
+            <div class="testimonial">
+                <p>"X-Ray для Майнкрафта работает идеально. Нашел все алмазы на сервере за пару часов!"</p>
+                <strong>- Дмитрий, Minecraft</strong>
+</div>
+            
+            <div class="testimonial">
+                <p>"Купил премиум версию и не пожалел. Постоянные обновления и техподдержка 24/7. Читы для DBD работают безупречно."</p>
+                <strong>- Иван, Dead by Daylight</strong>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <p>GameUltimate Cheats © 2023. Все права защищены.</p>
+        <p>Данный сайт не связан с разработчиками игр. Все названия игр являются собственностью их правообладателей.</p>
+        <p>Предупреждение: Использование читов может привести к блокировке аккаунта. Используйте на свой риск.</p>
+    </footer>
+
+    <script>
+        // Функция для скачивания файла
+        function downloadFile() {
+            // Создаем содержимое файла
+            const content = "Это фейковый файл 'чита'. Настоятельно не рекомендуем скачивать и использовать неофициальные программы из ненадежных источников, так как они могут содержать вредоносное ПО.\n\nБудьте осторожны и играйте честно!";
+            
+            // Создаем blob из содержимого
+            const blob = new Blob([content], { type: 'text/plain' });
+            const url = URL.createObjectURL(blob);
+            
+            // Создаем временную ссылку для скачивания
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'GameUltimate_Cheat_Setup.exe'; // Название файла
+            document.body.appendChild(a);
+            a.click();
+            
+            // Убираем элемент после скачивания
+            setTimeout(() => {
+                document.body.removeChild(a);
+                URL.revokeObjectURL(url);
+            }, 100);
+            
+            // Увеличиваем счетчик скачиваний
+            const countElement = document.getElementById('downloadCount');
+            countElement.textContent = parseInt(countElement.textContent) + 1;
+            
+            // Показываем сообщение
+            alert('Скачивание началось! После завершения откройте файл для установки.');
+        }
+        
+        // Динамическое изменение счетчика каждые несколько секунд
+        setInterval(() => {
+            const countElement = document.getElementById('downloadCount');
+            const currentCount = parseInt(countElement.textContent);
+            countElement.textContent = currentCount + Math.floor(Math.random() * 5) + 1;
+        }, 7000);
+        
+        // Добавляем эффект параллакса для героя
+        window.addEventListener('scroll', function() {
+            const scrolled = window.pageYOffset;
+            const hero = document.querySelector('.hero');
+            hero.style.backgroundPosition = 'center ' + (scrolled * 0.5) + 'px';
+        });
+    </script>
+</body>
+</html>
